@@ -1,36 +1,5 @@
 [
   {
-    "timestamp": "2026-11-03T16:40:49.618Z",
-    "dateStr": "11/04",
-    "timeStr": "01:40",
-    "results": {
-      "rakuten": {
-        "ファスティング": {
-          "rank": 17,
-          "organicRank": 12,
-          "prCount": 5
-        },
-        "酵素ドリンク": {
-          "rank": 22,
-          "organicRank": 17,
-          "prCount": 5
-        }
-      },
-      "amazon": {
-        "ファスティング": {
-          "rank": null,
-          "organicRank": null,
-          "prCount": 0
-        },
-        "酵素ドリンク": {
-          "rank": null,
-          "organicRank": null,
-          "prCount": 0
-        }
-      }
-    }
-  },
-  {
     "timestamp": "2026-11-04T01:45:33.089Z",
     "dateStr": "11/04",
     "timeStr": "10:45",
@@ -3078,6 +3047,37 @@
           "rank": 11,
           "organicRank": 6,
           "prCount": 5
+        },
+        "酵素ドリンク": {
+          "rank": 19,
+          "organicRank": 14,
+          "prCount": 5
+        }
+      },
+      "amazon": {
+        "ファスティング": {
+          "rank": null,
+          "organicRank": null,
+          "prCount": 0
+        },
+        "酵素ドリンク": {
+          "rank": null,
+          "organicRank": null,
+          "prCount": 0
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-24T02:01:08.196Z",
+    "dateStr": "12/24",
+    "timeStr": "11:01",
+    "results": {
+      "rakuten": {
+        "ファスティング": {
+          "rank": 6,
+          "organicRank": 6,
+          "prCount": 0
         },
         "酵素ドリンク": {
           "rank": 19,
